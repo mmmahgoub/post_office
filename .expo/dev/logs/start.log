@@ -1,0 +1,4 @@
+{"_e":"root:init","_t":1779446070602,"format":"v0-jsonl","version":"56.1.10"}
+{"_e":"env:mode","_t":1779446070603,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1779446070606,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1779446074079,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
